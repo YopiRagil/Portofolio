@@ -18,15 +18,20 @@ export default function Projects() {
                 </div>
               ))}
             </dl>
-            {project.link && (
-              <a
-                className="card-link"
-                href={project.link.href}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                {project.link.label} →
-              </a>
+            {project.links && (
+              <div className="card-links">
+                {project.links.map((link) => (
+                  <a
+                    key={link.href}
+                    className="card-link"
+                    href={link.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {link.label} →
+                  </a>
+                ))}
+              </div>
             )}
           </article>
         ))}

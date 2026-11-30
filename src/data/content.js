@@ -81,6 +81,21 @@ export const experience = [
 
 export const projects = [
   {
+    name: 'Physic: Interactive Physics Learning',
+    context: 'Personal project',
+    description:
+      'An offline-first Progressive Web App for learning physics. Students change variables with sliders and instantly see the result in interactive simulations. It has 11 modules, from gravity and projectile motion to fluids, waves, electrostatics, quantum physics, magnetism and sound, each at three levels (Basic, Intermediate, Advanced). An optional AI study assistant runs entirely in the browser with WebGPU, with no server and no API key.',
+    stacks: [
+      { label: 'Front end', items: 'Next JS 16, React 19, TypeScript, SVG, GSAP' },
+      { label: 'AI', items: 'WebLLM (in-browser model, opt-in)' },
+      { label: 'Deployment', items: 'Static export, PWA with service worker, GitHub Pages' },
+    ],
+    links: [
+      { label: 'Live site', href: 'https://fisika.online/' },
+      { label: 'GitHub', href: 'https://github.com/YopiRagil/physics-learning' },
+    ],
+  },
+  {
     name: 'Ecommerce',
     context: 'Alterra Academy bootcamp project',
     description:
@@ -111,7 +126,7 @@ export const projects = [
       { label: 'Back end', items: 'Flask RESTful, SQLAlchemy, MySQL' },
       { label: 'Deployment', items: 'AWS EC2, AWS RDS, AWS S3, Travis CI, Docker, Vercel' },
     ],
-    link: { label: 'Live demo', href: 'https://alta-learning.vercel.app/' },
+    links: [{ label: 'Live demo', href: 'https://alta-learning.vercel.app/' }],
   },
 ]
 

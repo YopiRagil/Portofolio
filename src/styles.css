@@ -389,6 +389,12 @@ nav {
   margin: 0;
 }
 
+.card-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+}
+
 .card-link {
   font-weight: 600;
 }
@@ -471,23 +477,9 @@ nav {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .card-grid:not(.card-grid-2) .card:last-child:nth-child(odd) {
-    grid-column: 1 / -1;
-  }
-
   .footer-inner {
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
-  }
-}
-
-@media (min-width: 1000px) {
-  .card-grid:not(.card-grid-2) {
-    grid-template-columns: repeat(3, 1fr);
-  }
-
-  .card-grid:not(.card-grid-2) .card:last-child:nth-child(odd) {
-    grid-column: auto;
   }
 }

@@ -1,4 +1,4 @@
-# Manual deploy to GitHub Pages. Run it from the Actions tab only after the owner approves the content.
+# Manual deploy to GitHub Pages (workflow_dispatch only). Run it from the Actions tab after the owner approves the content.
 name: Deploy to GitHub Pages
 
 on:
